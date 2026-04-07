@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join Member Revolution — application form, constitution, and FAQ.">
+    <title>Join — Member Revolution</title>
+    <link rel="stylesheet" type="text/css" href="Style.css">
+</head>
+<body data-page="join">
+
+    <header>
+        <nav>
+            <a href="index.html" class="site-brand">
+                <span class="brand-mark"></span>
+                <span class="brand-text">Member Revolution</span>
+            </a>
+            <ul class="topnav">
+                <li><button type="button" id="home">Home</button></li>
+                <li><button type="button" id="about">About</button></li>
+                <li><button type="button" class="active" id="join">Join</button></li>
+                <li><button type="button" id="news">News</button></li>
+                <li><button type="button" id="constitution">Constitution</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero hero-simple">
+            <div class="hero-inner fade-up">
+                <span class="hero-label" id="join-hero-label"></span>
+                <h1 id="join-hero-title"></h1>
+                <p class="hero-description" id="join-hero-desc"></p>
+            </div>
+        </section>
+
+        <!-- TIMELINE -->
+        <section class="section section-dark">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Getting Started</span>
+                    <h2 class="section-title">How It Works.</h2>
+                    <p class="section-subtitle">Three simple steps between you and joining the Revolution.</p>
+                </div>
+                <div class="container-narrow" style="padding: 0;">
+                    <div class="timeline" id="timeline"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- APPLICATION -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Apply</span>
+                    <h2 class="section-title">Ready? Let's Go.</h2>
+                </div>
+                <div class="card reveal">
+                    <h3>Application Form</h3>
+                    <p id="application-text"></p>
+                    <div class="cta-group">
+                        <a id="form-link" href="#" target="_blank" class="btn">Fill Out the Form</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONSTITUTION -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Document</span>
+                    <h2 class="section-title">The Constitution.</h2>
+                    <p class="section-subtitle">Our governing document — roles, anthems, rules, and everything that defines us.</p>
+                </div>
+                <div class="card reveal">
+                    <h3>Read the Official Constitution</h3>
+                    <p id="constitution-text"></p>
+                    <div class="cta-group">
+                        <a href="constitution.html" class="btn btn-outline">View Constitution</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-label">Questions</span>
+                    <h2 class="section-title">Frequently Asked.</h2>
+                    <p class="section-subtitle">Everything you might want to know before joining.</p>
+                </div>
+                <div class="container-narrow" style="padding: 0;">
+                    <div class="faq-list reveal" id="faq-list"></div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <span class="footer-text footer-copy"></span>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="join.html">Join</a>
+                <a href="news.html">News</a>
+                <a href="constitution.html">Constitution</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
